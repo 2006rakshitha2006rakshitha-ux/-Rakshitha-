@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Rakshitha Portfolio</title>
+
+  <style>
+
+    body {
+
+      margin: 0;
+
+      font-family: Arial, sans-serif;
+
+      background: pink;
+
+      color: #333;
+
+    }
+
+    header {
+
+      background: yellow;
+
+      text-align: center;
+
+      padding: 30px;
+
+    }
+
+    header img {
+
+      width: 120px;
+
+      height: 120px;
+
+      border-radius: 50%;
+
+      border: 4px solid pink;
+
+    }
+
+    header h1 {
+
+      margin: 10px 0 5px;
+
+    }
+
+    section {
+
+      padding: 40px 20px;
+
+      max-width: 900px;
+
+      margin: auto;
+
+    }
+
+    h2 {
+
+      text-align: center;
+
+      margin-bottom: 20px;
+
+    }
+
+    .certificates img {
+
+      width: 180px;
+
+      height: auto;
+
+      margin: 10px;
+
+      border: 2px solid yellow;
+
+      border-radius: 8px;
+
+    }
+
+    .contact {
+
+      text-align: center;
+
+    }
+
+    .contact p {
+
+      margin: 5px 0;
+
+    }
+
+    form {
+
+      max-width: 400px;
+
+      margin: 20px auto;
+
+      background: #fff;
+
+      padding: 20px;
+
+      border-radius: 10px;
+
+      box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+
+    }
+
+    form input, form textarea {
+
+      width: 100%;
+
+      margin: 10px 0;
+
+      padding: 10px;
+
+      border: 1px solid #ccc;
+
+      border-radius: 6px;
+
+    }
+
+    form button {
+
+      background: yellow;
+
+      border: none;
+
+      padding: 10px 20px;
+
+      cursor: pointer;
+
+      border-radius: 6px;
+
+      font-weight: bold;
+
+    }
+
+    footer {
+
+      background: yellow;
+
+      text-align: center;
+
+      padding: 15px;
+
+      margin-top: 30px;
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <!-- Header -->
+
+  <header>
+
+    <img src="https://i.postimg.cc/kGLGfgqy/IMG-20250903-203806.jpg/t="Profile Photo">
+
+    <h1>Rakshitha</h1>
+
+    <p>BCA Graduate</p>
+
+  </header>
+
+  <!-- About Me -->
+
+  <section>
+
+    <h2>About Me</h2>
+
+    <p>Hello! My name is Rakshitha. I am a BCA graduate with a passion for technology, learning, and building creative projects. This portfolio showcases my certificates and contact details.</p>
+
+  </section>
+
+  <!-- Certificates -->
+
+  <section class="certificates">
+
+    <h2>My Certificates</h2>
+
+    <div style="text-align:center;">
+
+      <img src="" alt="Certificate 1">
+
+      <img src="certificate2.jpg" alt="Certificate 2">
+
+      <img src="certificate3.jpg" alt="Certificate 3">
+
+    </div>
+
+    <p style="text-align:center;">(You can add more certificate images here)</p>
+
+  </section>
+
+  <!-- Contact Info -->
+
+  <section class="contact">
+
+    <h2>Contact Info</h2>
+
+    <p><strong>Phone:</strong> +91-7708712645</p>
+
+    <p><strong>Email:</strong>2006rakshitha2006rakshitha@gmil.com</p>
+
+    <p><strong>LinkedIn:</strong> <a href="https://linked in.com/in/yourprofile" target="_blank">Click Here</a></p>
+
+  </section>
+
+  <!-- Message Form -->
+
+  <section>
+
+    <h2>Send me a Message</h2>
+
+    <form onsubmit="sendMessage(event)">
+
+      <input type="text" placeholder="Your Name" required>
+
+      <input type="email" placeholder="Your Email" required>
+
+      <textarea rows="5" placeholder="Your Message" required></textarea>
+
+      <button type="submit">Send</button>
+
+    </form>
+
+  </section>
+
+  <!-- Footer -->
+
+  <footer>
+
+    <p>© 2025 Rakshitha | Portfolio Website</p>
+
+  </footer>
+
+  <script>
+
+    function sendMessage(event) {
+
+      event.preventDefault();
+
+      alert("Thank you! Your message has been sent.");
+
+    }
+
+  </script>
+
+</body>
+
+</html>
